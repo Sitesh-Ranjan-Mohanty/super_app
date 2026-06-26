@@ -136,19 +136,19 @@ const Register = () => {
               checked={accepted}
               onChange={(e) => setAccepted(e.target.checked)}
             />
-            <span>Share my registration data with Superapp</span>
+            <span className="check-box">Share my registration data with Superapp</span>
           </label>
           {errors.accepted && <p className="checkbox-error">{errors.accepted}</p>}
 
           <button type="submit">Sign Up</button>
 
           <p className="legal-copy">
-            By clicking on Sign up, you agree to Superapp Terms and Conditions of
-            Use.
+            By clicking on Sign up, you agree to Superapp <span className="green-text">Terms and Conditions of
+            Use</span>
           </p>
           <p className="legal-copy">
             To learn more about how Superapp collects, uses, shares and protects
-            your personal data please read Superapp Privacy Policy.
+            your personal data please read Superapp <span className="green-text">Privacy Policy</span>
           </p>
         </form>
       </section>

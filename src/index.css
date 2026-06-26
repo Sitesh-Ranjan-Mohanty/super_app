@@ -128,12 +128,15 @@ button:disabled {
   border-color: #ff3156 !important;
 }
 
-.register-form label > span,
 .checkbox-error {
   display: block;
   margin: 7px 0 0;
   color: #ff3156;
   font-size: 0.9rem;
+}
+
+.check-box{
+  color: #9a9a9a;
 }
 
 .consent-row {
@@ -176,7 +179,7 @@ button:disabled {
   line-height: 1.45;
 }
 
-.legal-copy::first-letter {
+.green-text {
   color: #72db73;
 }
 
